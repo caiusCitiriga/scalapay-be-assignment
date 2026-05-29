@@ -580,4 +580,4 @@ src/
             └── products-repo.service.ts  # DB access layer
 ```
 
-<p style="text-align:center">Made with ❤️ by Caius Citiriga</p>
+<p align="center">Made with ❤️ by Caius Citiriga</p>
